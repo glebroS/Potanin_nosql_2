@@ -1,0 +1,9 @@
+.env
+data/
+embeddings/
+__pycache__/
+*.npy
+*.zip
+*.json
+*.parquet
+*.txt
